@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#Green{
+    background-color: green;
+}
+
+#Red{
+    background-color: red;
+}
+
+#Blue{
+    background-color: blue;
+}
+
+button {
+    border-radius: 5px;
+    width: 100px;
+    height: 40px;
+    margin: 5px 
+}
